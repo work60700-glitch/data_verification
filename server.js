@@ -214,12 +214,12 @@ app.post('/verify', async (req, res) => {
         const device = detectDeviceType(ua);
 
         logVisitor(clientIp, ua, country, device);
-        const baseUrl = process.env.REDIRECT_BASE_URL || 'https://storedns27.com/share/t/2221';
+        const baseUrl = process.env.REDIRECT_BASE_URL || 'https://net-relay-a0ad.605c468634a70695049ca9b1.workers.dev/share/b5kREI83_-o';
         const cleanBaseUrl = baseUrl.endsWith('#') ? baseUrl.slice(0, -1) : baseUrl;
-        const redirectUrl = cleanBaseUrl + '/#' + atob(cleanB64);
+        //const redirectUrl = cleanBaseUrl + '/#' + atob(cleanB64);
         //const redirectUrl = cleanBaseUrl + '/' + encodeURIComponent(cleanB64);
         
-        // const redirectUrl = baseUrl + '#' + cleanB64;
+         const redirectUrl = baseUrl;
 
         return res.json({
             status: 'success',
