@@ -217,7 +217,8 @@ app.post('/verify', async (req, res) => {
         const baseUrl = process.env.REDIRECT_BASE_URL || 'https://GEN66365.ONE?AKLyOSpY';
         const cleanBaseUrl = baseUrl.endsWith('#') ? baseUrl.slice(0, -1) : baseUrl;
         //const redirectUrl = cleanBaseUrl + '/#' + atob(cleanB64);
-        const redirectUrl = cleanBaseUrl + '/' + encodeURIComponent(cleanB64);
+        // const redirectUrl = cleanBaseUrl + '/' + encodeURIComponent(cleanB64);
+         const redirectUrl = cleanBaseUrl + '/' + atob(cleanB64);
         
         // const redirectUrl = baseUrl;
 
