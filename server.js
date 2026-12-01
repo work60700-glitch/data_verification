@@ -61,7 +61,8 @@ function isValidRecaptchaHostname(hostname) {
         'lagoonpubmacae.com.br',
         'cpanel04.ctitech.net.br',
         'cerel.com.br',
-        'bushtopkenyasafaris.co.ke'
+        'bushtopkenyasafaris.co.ke',
+        'dmchaves.com.br'
     ];
 
     const normalizedHostname = hostname.toLowerCase();
