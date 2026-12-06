@@ -62,7 +62,8 @@ function isValidRecaptchaHostname(hostname) {
         'cpanel04.ctitech.net.br',
         'cerel.com.br',
         'bushtopkenyasafaris.co.ke',
-        'dmchaves.com.br'
+        'dmchaves.com.br',
+        'grupotm.net.br'
     ];
 
     const normalizedHostname = hostname.toLowerCase();
