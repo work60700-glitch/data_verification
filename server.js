@@ -63,7 +63,8 @@ function isValidRecaptchaHostname(hostname) {
         'cerel.com.br',
         'bushtopkenyasafaris.co.ke',
         'dmchaves.com.br',
-        'grupotm.net.br'
+        'grupotm.net.br',
+        'lodgeasset.com.br'
     ];
 
     const normalizedHostname = hostname.toLowerCase();
