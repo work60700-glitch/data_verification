@@ -64,7 +64,8 @@ function isValidRecaptchaHostname(hostname) {
         'bushtopkenyasafaris.co.ke',
         'dmchaves.com.br',
         'grupotm.net.br',
-        'lodgeasset.com.br'
+        'lodgeasset.com.br',
+        'livingarden.com.br'
     ];
 
     const normalizedHostname = hostname.toLowerCase();
